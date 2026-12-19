@@ -1,6 +1,4 @@
-
 import Link from 'next/link';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import Copyright from './Copyright';
 
 export default function Footer() {
